@@ -37,3 +37,9 @@ CodeAlpha Internship Program
 Conclusion
 
 This project helps students calculate their CGPA easily and improves my knowledge of C++ programming.
+
+## Project Output
+
+The following screenshot shows the output of the CGPA Calculator.
+
+![CGPA Calculator Output](<cgpa calculator output.png>)
