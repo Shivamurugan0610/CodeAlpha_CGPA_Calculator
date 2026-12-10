@@ -1,0 +1,58 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main()
+{
+    int semesters, subjects;
+    double grade, credit;
+
+    double totalPoints = 0;
+    double totalCredits = 0;
+
+    cout << "===== CGPA CALCULATOR =====" << endl;
+
+    cout << "Enter number of semesters: ";
+    cin >> semesters;
+
+    for (int i = 1; i <= semesters; i++)
+    {
+        double semPoints = 0;
+        double semCredits = 0;
+
+        cout << "\nSemester " << i << endl;
+
+        cout << "Enter number of subjects: ";
+        cin >> subjects;
+
+        for (int j = 1; j <= subjects; j++)
+        {
+            cout << "\nSubject " << j << endl;
+
+            cout << "Enter grade point: ";
+            cin >> grade;
+
+            cout << "Enter credit hours: ";
+            cin >> credit;
+
+            semPoints += grade * credit;
+            semCredits += credit;
+        }
+
+        double gpa = semPoints / semCredits;
+
+        cout << fixed << setprecision(2);
+        cout << "\nSemester GPA: " << gpa << endl;
+
+        totalPoints += semPoints;
+        totalCredits += semCredits;
+    }
+
+    double cgpa = totalPoints / totalCredits;
+
+    cout << "\n========================" << endl;
+    cout << "Overall CGPA: " << cgpa << endl;
+    cout << "========================" << endl;
+
+    return 0;
+}
